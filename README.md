@@ -35,7 +35,7 @@ Powered by the **0G Compute Network**, OGXBT ensures every analysis is accurate 
 
 ## Tech Stack
 
-- **0G Compute Network**: Verifiable AI computations with ZK proofs and TEEs ([Learn More](https://docs.0g.ai/build-with-0g/compute-network/overview)).
+- **0G Compute Network**: Verifiable AI computations with ZK proofs and TEEs ([Learn More](https://docs.0g.ai/concepts/compute)).
 - **Metamask**: Secure Ethereum wallet integration for authentication.
 - **API Integrations**: Connects with CTXBT, and potentially more providers.
 - **Frontend**: Intuitive interface (built with [insert framework if applicable, e.g., React]).
@@ -72,4 +72,4 @@ OGXBT prioritizes your privacy:
 
 ---
 
-**Citation**: Powered by [0G Compute Network](https://docs.0g.ai/build-with-0g/compute-network/overview).
+**Citation**: Powered by [0G Compute Network](https://docs.0g.ai/concepts/compute).
